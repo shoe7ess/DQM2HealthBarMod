@@ -1,6 +1,6 @@
 # Enemy HP Display: DRAGON QUEST MONSTERS: The Withered World
 
-Shows a native-style HP gauge (`HP current/max`) under the name of every enemy you can scout, so you know exactly when it's low enough to scout. The number turns orange/red along with the enemy's name. Unscoutable enemies (arena, story fights, some bosses) get no gauge.
+Shows a native-style HP gauge (`HP current/max`) under the name of every enemy you can scout, so you know exactly when it's low enough to scout. The number turns orange/red along with the enemy's name. Unscoutable enemies (arena, story fights, some bosses) get no gauge. It also re-aligns the size and rank badges to above the name and health, which I feel looks better than vanilla (though a vanilla badge position of the mod exists as well).
 
 ## Screenshots
 ![Healthbar](https://i.imgur.com/pqZnlrz.png)
