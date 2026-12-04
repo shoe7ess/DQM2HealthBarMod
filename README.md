@@ -2,6 +2,11 @@
 
 Shows a native-style HP gauge (`HP current/max`) under the name of every enemy you can scout, so you know exactly when it's low enough to scout. The number turns orange/red along with the enemy's name. Unscoutable enemies (arena, story fights, some bosses) get no gauge.
 
+## Screenshots
+![Healthbar](https://i.imgur.com/pqZnlrz.png)
+##
+![The Bar Changes Colors With Health](https://i.imgur.com/Jgj8M0V.png)
+
 ## Requirements
 - [UE4SS experimental v4.0.0-29 or newer](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental-latest)
 
